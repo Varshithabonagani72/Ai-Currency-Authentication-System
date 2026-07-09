@@ -2,7 +2,7 @@
 
 ## PROJECT OVERVIEW
 
-* Developed as a college RTP project
+* Developed as a college RTRP project
 * AI based currency authentication system
 * Detects whether uploaded currency notes are real or fake
 * Built using Python, Flask, and Deep Learning
